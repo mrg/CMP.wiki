@@ -86,3 +86,12 @@ Annotations for the setter method for this to-one relationship.
   </templates>
 </extensions>
 ```
+
+# Java Changes
+
+TBD, but need to augment current Cayenne classes so you can do things like `anObjAttribute.getAnnotations()`
+which returns a List<String>.
+
+# Velocity Changes
+
+TBD, but deed to update existing default templates to reference extension data.
